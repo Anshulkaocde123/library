@@ -1,0 +1,2 @@
+library manage system
+Initial Design: Core user authentication and book tracking.
