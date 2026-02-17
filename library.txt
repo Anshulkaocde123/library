@@ -1,2 +1,4 @@
 library manage system
 Initial Design: Core user authentication and book tracking.
+Database Schema: books(id, title, author, status)
+Error Handling: Null pointers handled during checkout routing.
